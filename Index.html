@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr. Berg Online Courses</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', sans-serif;
+    }
+    body {
+      background-color: #fff9f6;
+      color: #333;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background: white;
+    }
+    header .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      width: 15%;
+    }
+    header .logo img{
+      width: 100%;
+    }
+    header nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+    header .sign-up {
+      background-color: #7e3af2;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 10px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .sub-nav {
+      display: flex;
+      justify-content: center;
+      background-color: #7e3af2;
+      padding: 12px 0;
+      border-radius: 30px;
+      margin: 20px auto;
+      width: 90%;
+      color: white;
+    }
+    .sub-nav a {
+      margin: 0 25px;
+      color: white;
+      font-weight: 500;
+      text-decoration: none;
+    }
+    .hero {
+      text-align: center;
+      padding: 40px 20px;
+      background-image: url(img/BG.png);
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: cover;
+    }
+    .hero h1 {
+      font-size: 32px;
+    }
+    .hero h1 span {
+      color: #7e3af2;
+    }
+    .highlight {
+      text-decoration: underline;
+      text-decoration-color: #ffd43b;
+      text-decoration-thickness: 4px;
+      text-underline-offset: 6px;
+    }
+    .hero-content-wrapper {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+   
+      margin-top: 40px;
+      flex-wrap: wrap;
+    }
+    .features-column {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+    .hero-image {
+      max-width: 500px;
+      width: 100%;
+    }
+    .feature-box {
+      background-color: white;
+      border-radius: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      padding: 20px;
+      width: 260px;
+      text-align: center;
+    }
+    .f_b_movel{
+        margin-left: -30%;
+    }
+    .f_b_moveR{
+      margin-left: 30%;;
+    }
+    .feature-box img {
+      width: 40px;
+      margin-bottom: 10px;
+    }
+    .course-details {
+  background: #fffaf7;
+  padding: 10px 20px;
+  font-family: 'Inter', sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.course-content {
+  display: grid;
+  grid-template-columns: .3fr .7fr;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 50px;
+}
+
+.course-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.course-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.section-label {
+  letter-spacing: 2px;
+  color: #888;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.course-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 10px 0 20px;
+  color: #1a1a1a;
+}
+
+.course-title .highlight {
+  color: #7a3ffc;
+}
+
+.description {
+  color: #4a4a4a;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.enroll-button {
+  display: inline-block;
+  background-color: #7a3ffc;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  margin: 20px 0;
+}
+
+
+.course-stats {
+  display: flex;
+  gap: 0;
+  flex-wrap: nowrap;
+  background: white;
+  padding: 20px 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  max-width: 600px;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.stat-box {
+  flex: 1;
+  padding: 0 20px;
+}
+
+.stat-box:not(:first-child) {
+  border-left: 1px solid #e0e0e0;
+}
+
+.stat-box .icon {
+  font-size: 28px;
+}
+
+.stat-box p {
+  margin: 10px 0 5px;
+  font-weight: 500;
+  color: #444;
+}
+
+.stat-box h3 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #7a3ffc;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.result-section {
+  background-color: #fefaf6;
+  padding: 60px 20px;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  background-image: url(img/BG2.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.section-heading {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 40px;
+  line-height: 1.4;
+}
+
+.section-heading .highlight {
+  color: #7f38ec;
+  font-weight: 700;
+}
+
+.result-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.result-card {
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+  text-align: left;
+  transition: transform 0.3s ease;
+}
+
+.result-card:hover {
+  transform: translateY(-5px);
+}
+
+.result-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.result-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.result-card p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.result-card button {
+  background-color: #ef3e84;
+  color: white;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 30px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.result-card button:hover {
+  background-color: #d92f70;
+}
+
+
+
+
+
+
+
+
+
+
+
+.invite-section {
+  background-color: #fffaf3;
+  padding: 60px 20px;
+  background-image: url(img/BG3.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.invite-container {
+  display: grid;
+  grid-template-columns: .65fr .35fr;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+.invite-left h2 {
+  font-size: 32px;
+  font-weight: bold;
+  color: #333;
+}
+
+.invite-left .highlight {
+  color: #812bea;
+  font-weight: 700;
+  display: inline-block;
+  position: relative;
+}
+
+.invite-left .highlight::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 100%;
+  height: 6px;
+  background-color: #ffcd00;
+  border-radius: 20px;
+  z-index: -1;
+}
+
+.invite-left p {
+  margin-top: 20px;
+  color: #666;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.invite-stats {
+
+  background-color: white;
+  display: flex;
+padding: 0px;
+  margin-top: 30px;
+  justify-self: right;
+  margin-right: -20%;
+  border-radius: 1em;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  z-index: 2;
+}
+
+.invite-box {
+  background-color: white;
+ 
+  padding: 20px 30px;
+  border-radius: 12px;
+  min-width: 130px;
+  text-align: center;
+    z-index: 2;
+}
+
+.stat-title {
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.stat-value {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.stat-value.purple {
+  color: #812bea;
+}
+
+.stat-value.red {
+  color: #ff3b62;
+}
+
+.invite-right {
+  text-align: center;
+}
+
+.invite-right img {
+  max-width: 100%;
+  height: auto;
+}
+
+
+
+
+
+
+
+
+
+
+.outcome-section {
+  background-color: #fefbf7;
+  padding: 60px 20px;
+  font-family: 'Poppins', sans-serif;
+  position: relative;
+   background-image: url(img/BGNORMAL.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.outcome-container {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+}
+
+.outcome-container h2 {
+  font-size: 2.5rem;
+  color: #1e1e1e;
+  margin-bottom: 50px;
+  font-weight: 600;
+}
+
+.outcome-container h2 span {
+  color: #9c6efb;
+}
+
+.quote-box {
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.05);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  position: absolute;
+  top: -45px;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 4px solid white;
+}
+
+.quote-content {
+  margin-top: 60px;
+  color: #666;
+  font-size: 1rem;
+  line-height: 1.7;
+  position: relative;
+}
+
+.quote-icon {
+  font-size: 2rem;
+  color: #9c6efb;
+  display: inline-block;
+}
+
+.quote-icon.top {
+  position: absolute;
+  top: -20px;
+  left: -10px;
+}
+
+.quote-icon.bottom {
+  float: right;
+  margin-top: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+.achieve-results {
+    background-color: #fffaf3;
+    
+    background-image: url(img/BG3.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+
+    display: grid;
+    grid-template-columns: .3fr .7fr;
+  
+
+    padding: 80px 20px;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.achieve-results h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1e1e1e;
+  text-align: left;
+  margin-bottom: 50px;
+}
+
+.achieve-results h2 .highlight {
+  color: #8f50fd;
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  max-width: 65%;
+}
+
+.result-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.result-box img {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 10px;
+}
+
+.result-box h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e1e1e;
+  margin-bottom: 8px;
+}
+
+.result-box h3.highlight-red {
+  color: #ff5c4d;
+}
+
+.result-box p {
+  font-size: 14px;
+  color: #8b8b8b;
+  line-height: 1.4;
+}
+
+.results-img {
+  max-width: 100%;
+
+  right: 0;
+  bottom: 0;
+}
+
+.results-img img {
+  width: 100%;
+  max-width: 350px;
+}
+
+
+.menu-toggle {
+  display: none; /* Hide by default (desktop) */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+    /* ==================== RESPONSIVE STYLES ==================== */
+
+/* Tablet adjustments */
+@media (max-width: 992px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px 20px;
+  }
+
+  header nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background: white;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    padding: 15px 0;
+    border-top: 1px solid #eee;
+  }
+
+  header nav a {
+    margin: 10px 20px;
+  }
+
+  header .menu-toggle {
+    display: block;
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #333;
+    position: absolute;
+    right: 20px;
+    top: 20px;
+  }
+
+  .sub-nav {
+    flex-wrap: wrap;
+    text-align: center;
+  }
+
+  .hero-content-wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .f_b_movel,
+  .f_b_moveR {
+    margin-left: 0;
+  }
+
+  .course-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .course-stats {
+    flex-direction: column;
+    gap: 20px;
+    max-width: 100%;
+  }
+
+  .invite-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .invite-stats {
+    margin: 20px auto 0;
+  }
+
+  .achieve-results {
+    grid-template-columns: 1fr;
+  }
+
+  .results-grid {
+    max-width: 100%;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block; /* Show only on mobile */
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #333;
+    position: absolute;
+    right: 20px;
+    top: 20px;
+  }
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+  header {
+    padding: 10px 15px;
+  }
+
+  header .logo {
+    width: 40%;
+  }
+
+  .hero h1 {
+    font-size: 24px;
+  }
+
+  .feature-box {
+    width: 100%;
+  }
+
+  .course-title {
+    font-size: 24px;
+  }
+
+  .section-heading {
+    font-size: 24px;
+  }
+
+  .result-card img {
+    height: auto;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="img/logo.png" alt="Dr. Berg Logo">
+    </div>
+    <button class="menu-toggle">☰</button>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Courses</a>
+      <a href="#">About</a>
+      <a href="#">Contact Us</a>
+    </nav>
+    <button class="sign-up">Sign Up</button>
+  </header>
+
+  <div class="sub-nav">
+    <a href="#">Result</a>
+    <a href="#">For whom</a>
+    <a href="#">Course program</a>
+    <a href="#">Enroll in the course</a>
+  </div>
+
+  <section class="hero">
+    <h1><span>Find Yourself</span> in Every Corner <span class="highlight">of the World</span></h1>
+    <div class="hero-content-wrapper">
+      <div class="features-column">
+        <div class="feature-box f_b_moveR">
+          <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Icon">
+          <p>Over 30 years in the field of healthy nutrition</p>
+        </div>
+        <div class="feature-box">
+          <img src="https://cdn-icons-png.flaticon.com/512/2089/2089675.png" alt="Icon">
+          <p>Conducted over 5,500 seminars on health and nutrition topics</p>
+        </div>
+      </div>
+      <img class="hero-image" src="img/drberg.png" alt="Dr. Berg">
+      <div class="features-column">
+        <div class="feature-box f_b_movel">
+          <img src="https://cdn-icons-png.flaticon.com/512/942/942748.png" alt="Icon">
+          <p>Trained over 2,500 physicians worldwide</p>
+        </div>
+        <div class="feature-box">
+          <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="Icon">
+          <p>Authored multiple best-selling books on health, nutrition, and weight loss</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="course-details">
+  <div class="container">
+    <div class="course-content">
+      <div class="course-image">
+         <p class="section-label">COURES DETAILS</p>
+        <img src="img/woman.png" alt="Course Image" />
+      </div>
+      <div class="course-text">
+       
+        <h2 class="course-title">
+          COURSE <span class="highlight">"More energy & less stress»</span> with Dr.Berg
+        </h2>
+        <p class="description">
+          A unique course from an expert in the field of health and nutrition with support to the result YOU need,
+          FROM reducing stress TO increasing energy
+        </p>
+        <p class="description">
+          After completing this course, you will have no questions left about how to cope with stress,
+          improve the quality of sleep and stay alert.
+        </p>
+        <a href="#" class="enroll-button">Enroll in the course</a>
+        <div class="course-stats">
+          <div class="stat-box">
+            <i class="icon">👥</i>
+            <p>Expert Team</p>
+            <h3>50+</h3>
+          </div>
+          <div class="stat-box">
+            <i class="icon">🗣️</i>
+            <p>Languages</p>
+            <h3>3+</h3>
+          </div>
+          <div class="stat-box">
+            <i class="icon">🎓</i>
+            <p>Course Students</p>
+            <h3>55.76k</h3>
+          </div>
+
+        </div>
+
+
+      </div>
+    </div>
+  </div>
+</section>
+<section class="result-section">
+  <h2 class="section-heading">
+    As a result of this course <span class="highlight">you will be able to</span>
+  </h2>
+
+  <div class="result-grid">
+    <div class="result-card">
+      <img src="img/11.png" alt="Increase energy">
+      <h3>Increase energy levels</h3>
+      <p>Find out which foods decrease your energy and which increase it</p>
+      <button>Read More</button>
+    </div>
+
+    <div class="result-card">
+      <img src="img/22.png" alt="Sleep quality">
+      <h3>Improve the quality of sleep</h3>
+      <p>You will learn how to improve the quality of your sleep and be able to feel refreshed in the morning.</p>
+      <button>Read More</button>
+    </div>
+
+    <div class="result-card">
+      <img src="img/33.png" alt="Healthy meal plan">
+      <h3>Make a healthy meal plan</h3>
+      <p>You will learn how to eat properly to maintain high energy levels and solve many digestive problems.</p>
+      <button>Read More</button>
+    </div>
+
+    <div class="result-card">
+      <img src="img/44.png" alt="Kitchen">
+      <h3>Plan easy cooking routines</h3>
+      <p>Learn to save time and stress in the kitchen by creating simple and healthy meal routines.</p>
+      <button>Read More</button>
+    </div>
+
+    <div class="result-card">
+      <img src="img/55.png" alt="Happy woman">
+      <h3>Boost mental well-being</h3>
+      <p>Understand how diet and habits impact mood and how to improve emotional resilience.</p>
+      <button>Read More</button>
+    </div>
+
+    <div class="result-card">
+      <img src="img/66.png" alt="Laughing man">
+      <h3>Feel more confident</h3>
+      <p>Gain more control over your health and start feeling confident in your body and choices.</p>
+      <button>Read More</button>
+    </div>
+  </div>
+</section>
+<section class="invite-section">
+  <div class="invite-container">
+    <div class="invite-left">
+      <h2>
+        I invite you to go on an 
+        <span class="highlight">exciting adventure called a happy life.</span>
+      </h2>
+      <p>
+        We don’t just get rid of stress, but we also understand the causes of
+        stress and lack of energy and strength. <br>
+        Once and for all: you will learn to regulate your energy levels and gain 
+        knowledge and skills that will not disappear over time!<br>
+        <strong>The best part:</strong><br>
+        You don't need to search for additional materials on the Internet, because 
+        the course already has everything you might need. <br>
+        + Your mood will improve as you eat better and achieve success!
+      </p>
+      
+      <div class="invite-stats">
+        <div class="invite-box">
+          <p class="stat-title">Registered</p>
+          <p class="stat-value purple">34.87k</p>
+        </div>
+        <div class="invite-box">
+          <p class="stat-title">Languages</p>
+          <p class="stat-value red">50+</p>
+        </div>
+      </div>
+    </div>
+    <div class="invite-right">
+  
+      <img src="img/drberg1.png" alt="Dr. Berg" /> 
+    </div>
+  </div>
+</section>
+
+
+<section class="outcome-section">
+  <div class="outcome-container">
+    <h2>
+      Why is your outcome in this program <span>inevitable</span>?
+    </h2>
+
+    <div class="quote-box">
+      <img src="img/Drbergpro.jpeg" alt="Dr. Berg" class="profile-img" />
+      <div class="quote-content">
+        <span class="quote-icon top">“</span>
+        <p>
+          This is not just a course with recorded lessons, but rather support to achieve the result that you specifically need. Your curators will help you, correct mistakes and answer questions!
+        </p>
+        <span class="quote-icon bottom">”</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="achieve-results">
+  <div class="results-img">
+    <img src="img/girl.png" alt="Girl pointing" />
+    
+  </div>
+
+  <div class="container">
+    <h2><span>How exactly</span> can we help you <span class="highlight">achieve results</span>?</h2>
+
+    <div class="results-grid">
+      <!-- Top Row -->
+      <div class="result-box">
+        <img src="img/answer.png" alt="Answering Queries Icon" />
+        <h3>Answering Queries</h3>
+        <p>We will answer your questions in your personal account on the training platform</p>
+      </div>
+
+      <div class="result-box">
+        <img src="img/answer2.png" alt="Assignment Review Icon" />
+        <h3 class="highlight-red">Assignment Review</h3>
+        <p>We will check, correct errors and adjust the course assignments</p>
+      </div>
+
+      <div class="result-box">
+        <img src="img/answer3.png" alt="Help with Tasks Icon" />
+        <h3>Help with Tasks</h3>
+        <p>We will support you and help you cope with difficulties and tasks</p>
+      </div>
+
+      <!-- Bottom Row -->
+      <div class="result-box">
+        <img src="img/answer4.png" alt="Success Journey Icon" />
+        <h3>Success Journey</h3>
+        <p>We will guide you to the result so that you reach your goal by the end of the course</p>
+      </div>
+
+      <div class="result-box">
+        <img src="img/answer5.png" alt="Keep Going Icon" />
+        <h3 class="highlight-red">Keep Going</h3>
+        <p>We will help you reach the end of the course so that you do not lose strength and motivation</p>
+      </div>
+
+      <div class="result-box">
+        <img src="img/answer6.png" alt="Caring Guidance Icon" />
+        <h3>Caring Guidance</h3>
+        <p>We will provide emotional support during the course</p>
+      </div>
+    </div>
+  </div>
+
+  
+</section>
+
+
+<section class="result-section">
+  <h2 class="section-heading">
+    Do you recognize <span class="highlight">yourself? </span>
+  </h2>
+
+  <div class="result-grid">
+    <div class="result-card">
+      <img src="img/1self.png" alt="Increase energy">
+      <h3>Lack of energy</h3>
+      <p>-it is difficult to maintain energy levels during the work day</p>
+      <p>-I have no energy in the evening to communicate with my family</p>
+      <p>-often feel exhausted</p>
+      
+    </div>
+
+    <div class="result-card">
+      <img src="img/2self.png" alt="Sleep quality">
+      <h3>Stress is affecting you</h3>
+      <p>Poor nutrition makes it difficult to manage stress</p>
+      <p>it's hard to concentrate on work</p>
+      <p>often feel tired for family communication</p>
+      <p>it's hard to fall asleep</p>      
+    </div>
+
+    <div class="result-card">
+      <img src="img/3Self.png" alt="Healthy meal plan">
+      <h3>Lack of productivity</h3>
+      <p>you do less than you could and wanted to</p>
+      <p>you feel tired already by lunchtime</p>
+      <p>A disordered sleep pattern further reduces your enthusiasm and energy levels</p>
+
+    </div>
+
+    <div class="result-card">
+      <img src="img/4self.png" alt="Kitchen">
+      <h3>Bad sleep</h3>
+      <p>you have trouble sleeping</p>
+      <p>you wake up feeling broken in the morning</p>
+      <p>you wake up at night and can't fall asleep</p>
+      
+    </div>
+
+    <div class="result-card">
+      <img src="img/5self.png" alt="Happy woman">
+      <h3>Physical exercise</h3>
+      <p>It's difficult to find the time to exercise regularly</p>
+      <p>I don't have the strength to do sports</p>
+      <p>by evening too sluggish to do any exercise</p>
+    </div>
+
+    <div class="result-card">
+      <img src="img/6self.png" alt="Laughing man">
+      <h3>Unhealthy food</h3>
+      <p>you eat irregularly</p>
+      <p>It is difficult to eat nutritious and filling food on a regular basis</p>
+      <p>don't drink water during the day</p>
+      
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+<script>
+  document.addEventListener("DOMContentLoaded", function(){
+    const menuToggle = document.querySelector(".menu-toggle");
+    const nav = document.querySelector("header nav");
+
+    menuToggle.addEventListener("click", function(){
+      nav.style.display = nav.style.display === "flex" ? "none" : "flex";
+    });
+  });
+</script>
+
+</body>
+</html>
